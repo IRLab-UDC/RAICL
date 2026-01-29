@@ -1,4 +1,4 @@
-# 🚀 Retrieval-Augmented In-Context Learning for Hate Speech Detection
+# 🚀 Inference-Time In-Context Learning for Hate Speech Detection via Semantic Retrieval
 
 This repository contains the code and data for **RAICL**, a retrieval-augmented in-context learning framework for robust hate speech detection in social media content. **RAICL** combines dynamically retrieved demonstrations with large language model (LLM) prompting, allowing models to adapt to evolving content without retraining.
 
